@@ -1,57 +1,11 @@
 {
-  "MHD4GB": {
-    "code": "MHD4GB",
-    "hostId": "p1",
+  "DCMQ4R": {
+    "code": "DCMQ4R",
+    "hostId": "p-mxsu7rn2-wp0mj7",
     "players": [
       {
-        "id": "p1",
-        "name": "Alpha"
-      },
-      {
-        "id": "p2",
-        "name": "Beta"
-      },
-      {
-        "id": "p3",
-        "name": "Gamma"
-      }
-    ],
-    "status": "playing",
-    "questionIds": [
-      "sc1136",
-      "sc0172",
-      "sc0581",
-      "sc0272",
-      "sc1018",
-      "sc1381",
-      "sc0616",
-      "sc0790",
-      "sc0336",
-      "sc1475",
-      "sc0975",
-      "sc1491",
-      "sc0629",
-      "sc1412",
-      "sc0812"
-    ],
-    "questionIndex": 1,
-    "answers": {},
-    "lastResults": {},
-    "scores": {
-      "p1": 0,
-      "p2": 1,
-      "p3": 0
-    },
-    "createdAt": "2026-11-25T07:56:20.715Z",
-    "updatedAt": "2026-11-25T07:56:42.736Z"
-  },
-  "E72ETH": {
-    "code": "E72ETH",
-    "hostId": "p-mwvuf1o5-f0tlg6",
-    "players": [
-      {
-        "id": "p-mwvuf1o5-f0tlg6",
-        "name": "haja"
+        "id": "p-mxsu7rn2-wp0mj7",
+        "name": "Guest GoldenAce168"
       }
     ],
     "status": "lobby",
@@ -60,49 +14,9 @@
     "answers": {},
     "lastResults": {},
     "scores": {
-      "p-mwvuf1o5-f0tlg6": 0
+      "p-mxsu7rn2-wp0mj7": 0
     },
-    "createdAt": "2026-11-25T08:09:58.744Z",
-    "updatedAt": "2026-11-25T08:09:58.745Z"
-  },
-  "CJ2KBV": {
-    "code": "CJ2KBV",
-    "hostId": "p-mwvuf1o5-f0tlg6",
-    "players": [
-      {
-        "id": "p-mwvuf1o5-f0tlg6",
-        "name": "haja"
-      }
-    ],
-    "status": "lobby",
-    "questionIds": [],
-    "questionIndex": 0,
-    "answers": {},
-    "lastResults": {},
-    "scores": {
-      "p-mwvuf1o5-f0tlg6": 0
-    },
-    "createdAt": "2026-11-25T08:10:00.094Z",
-    "updatedAt": "2026-11-25T08:12:15.802Z"
-  },
-  "X6LNRK": {
-    "code": "X6LNRK",
-    "hostId": "p-mwvuf1o5-f0tlg6",
-    "players": [
-      {
-        "id": "p-mwvuf1o5-f0tlg6",
-        "name": "haja"
-      }
-    ],
-    "status": "lobby",
-    "questionIds": [],
-    "questionIndex": 0,
-    "answers": {},
-    "lastResults": {},
-    "scores": {
-      "p-mwvuf1o5-f0tlg6": 0
-    },
-    "createdAt": "2026-11-25T08:12:06.468Z",
-    "updatedAt": "2026-11-25T08:12:06.468Z"
+    "createdAt": "2026-12-18T10:24:51.589Z",
+    "updatedAt": "2026-12-18T10:24:51.589Z"
   }
 }
